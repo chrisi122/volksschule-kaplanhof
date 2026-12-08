@@ -1,4 +1,4 @@
-import { cp, lstat, mkdir, readFile, readdir, unlink, writeFile } from 'node:fs/promises';
+import { cp, lstat, mkdir, readFile, readdir, unlink } from 'node:fs/promises';
 import { resolve, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -86,6 +86,5 @@ if (assetsInfo) {
   }
   await cp(assets, resolve(output, 'assets'), { recursive: true });
 }
-await writeFile(resolve(output, '.nojekyll'), '');
 console.log(`${websiteFiles.length} Website-Dateien zusammengestellt; ${checkedReferences} lokale Dateiverweise geprüft.`);
 console.log('Ausgabe: _site. Abgabedokumentation und Entwicklungsdateien werden nicht veröffentlicht.');

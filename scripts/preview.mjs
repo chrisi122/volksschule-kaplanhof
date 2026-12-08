@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = new URL('../', import.meta.url);
 const pages = new Set([
   'index.html', 'schule.html', 'klassen.html', 'eltern.html',
-  'aktuelles.html', 'kontakt.html', 'styles.css',
+  'so-kommunizieren-wir.html', 'aktuelles.html', 'kontakt.html', 'styles.css',
 ]);
 const port = Number(process.env.PORT || 4173);
 

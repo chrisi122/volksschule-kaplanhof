@@ -2,7 +2,7 @@
   "name": "volksschule-kaplanhof",
   "version": "1.0.0",
   "private": true,
-  "description": "Lokales Studienprojekt: Schulhomepage der fiktiven Volksschule Kaplanhof, Meilenstein 1.",
+  "description": "Schulhomepage der fiktiven Volksschule Kaplanhof im Rahmen eines Studienprojekts.",
   "type": "module",
   "scripts": {
     "start": "node scripts/preview.mjs",
